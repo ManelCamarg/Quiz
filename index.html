@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Dinâmico de Substantivos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="start-screen" id="start-screen">
+        <h1>Bem-vindo ao Quiz sobre Substantivos!</h1>
+        <p>Teste seus conhecimentos. Você terá 30 segundos para responder cada pergunta.</p>
+        <button id="start-btn">Iniciar Quiz</button>
+    </div>
+
+    <div class="quiz-container hidden" id="quiz-container">
+        <div class="quiz-header">
+            <p id="question-counter"></p>
+            <div id="timer">30</div>
+        </div>
+        <div id="quiz-body">
+            </div>
+    </div>
+
+    <div class="results-container hidden" id="results-container">
+        <h1>Fim de Jogo!</h1>
+        <p>Respostas Corretas: <span id="correct-answers">0</span></p>
+        <p>Respostas Erradas: <span id="incorrect-answers">0</span></p>
+        <p>Não Respondidas: <span id="unanswered-questions">0</span></p>
+        <button id="restart-btn">Tentar Novamente</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
